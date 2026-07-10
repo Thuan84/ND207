@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Infographic Nghị định 207/2026/NĐ-CP</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Times New Roman',serif;background:#e8edf5;color:#1a2740;}
+.page{max-width:1260px;margin:0 auto;background:#fff;}
+
+/* ===== HEADER ===== */
+.header{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;
+  background:linear-gradient(135deg,#1a3a6b 0%,#0f2647 100%);color:#fff;padding:16px 22px;
+  border-bottom:5px solid #c5a028;}
+.hdr-emblem{width:60px;height:60px;border-radius:50%;background:#c5a028;display:flex;align-items:center;
+  justify-content:center;font-size:28px;border:3px solid #ffe08a;}
+.hdr-title{font-size:20px;font-weight:700;letter-spacing:.3px;line-height:1.3;}
+.hdr-sub{font-size:12.5px;color:#dfe8fa;margin-top:5px;line-height:1.5;}
+.hdr-pills{display:flex;flex-direction:column;gap:6px;align-items:flex-end;}
+.hdr-pill{background:rgba(197,160,40,.92);color:#1a3a6b;font-size:11.5px;font-weight:700;
+  padding:5px 12px;border-radius:14px;white-space:nowrap;}
+
+/* ===== BODY GRID ===== */
+.body{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;padding:14px;align-items:start;
+  background:#eef2f9;}
+.col{display:flex;flex-direction:column;gap:9px;}
+@media(max-width:1000px){.body{grid-template-columns:1fr 1fr;}}
+@media(max-width:620px){.body{grid-template-columns:1fr;} .header{grid-template-columns:50px 1fr;}
+  .hdr-pills{display:none;} .hdr-emblem{width:44px;height:44px;font-size:20px;}}
+
+/* ===== SECTION HEADER ===== */
+.sh{display:flex;align-items:center;gap:7px;background:#1a3a6b;color:#fff;padding:7px 10px;
+  border-radius:6px 6px 0 0;font-weight:700;font-size:12.5px;border-left:5px solid #c5a028;}
+.sh.g{background:#1e5c34;border-left-color:#7bc47f;}
+.sh.r{background:#7a1f1f;border-left-color:#e0a3a3;}
+.sh.gold{background:#6b4e10;border-left-color:#ffe08a;}
+.sh-icon{font-size:14px;}
+.sh-text{flex:1;line-height:1.3;}
+.sh-art{background:rgba(255,255,255,.18);font-size:9.5px;font-weight:700;padding:2px 7px;
+  border-radius:10px;white-space:nowrap;}
+
+/* Block wrapper directly under a header, gives cohesive card look */
+.blk{background:#f7f9fd;border:1px solid #d7e2f2;border-top:none;border-radius:0 0 6px 6px;
+  padding:8px 10px;margin-top:-9px;}
+
+/* ===== LISTS ===== */
+.rl{display:flex;flex-direction:column;gap:5px;}
+.ri{display:flex;gap:6px;background:#f7f9fd;border:1px solid #dce6f4;border-radius:5px;
+  padding:6px 8px;font-size:11.3px;line-height:1.45;}
+.ri-icon{flex-shrink:0;font-size:12px;}
+.ri-text strong{color:#1a3a6b;}
+.ri.g{background:#f1f8f2;border-color:#bfe0c4;}
+.ri.g .ri-text strong{color:#1e5c34;}
+.ri.r{background:#fbf0f0;border-color:#e6bcbc;}
+.ri.r .ri-text strong{color:#7a1f1f;}
+.ri.b{background:#eef4fc;border-color:#bcd4ee;}
+
+/* ===== TABLE ===== */
+.gt{width:100%;border-collapse:collapse;font-size:10.8px;margin:2px 0;}
+.gt th{background:#1a3a6b;color:#fff;padding:5px 6px;font-size:10px;font-weight:700;text-align:center;}
+.gt td{border:1px solid #d3dfef;padding:5px 6px;line-height:1.4;vertical-align:middle;}
+.gt tr:nth-child(even) td{background:#eef3fa;}
+.gt.g th{background:#1e5c34;}
+.gt.r th{background:#7a1f1f;}
+
+/* ===== STAT ROW ===== */
+.stat-row{display:flex;gap:6px;flex-wrap:wrap;}
+.sb{flex:1;min-width:70px;background:#eef3fb;border:1px solid #c8d8ee;border-radius:6px;
+  padding:6px 4px;text-align:center;}
+.sb-num{font-size:15px;font-weight:700;color:#1a3a6b;}
+.sb-unit{font-size:9px;color:#4a638a;}
+.sb-desc{font-size:9px;color:#5a708f;margin-top:1px;}
+.sb.gold{background:#fbf4e0;border-color:#e8d38f;}
+.sb.gold .sb-num{color:#8a6d10;}
+.sb.g{background:#eef8ef;border-color:#b9dcc0;}
+.sb.g .sb-num{color:#1e5c34;}
+
+/* ===== GRID / PG ===== */
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:5px;}
+.pi{background:#f7f9fd;border:1px solid #dce6f4;border-radius:5px;padding:5px 6px;font-size:10.3px;
+  display:flex;gap:5px;line-height:1.35;}
+.pi-num{flex-shrink:0;width:16px;height:16px;background:#1a3a6b;color:#fff;border-radius:50%;
+  font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+
+/* ===== FLOW ===== */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:3px;}
+.fs{background:#1a3a6b;color:#fff;border-radius:6px;padding:5px 7px;font-size:10px;flex:1;
+  min-width:70px;text-align:center;}
+.fs-num{font-weight:700;color:#ffe08a;font-size:10.5px;}
+.fs-title{font-weight:700;margin-top:1px;}
+.fs-desc{font-size:9px;color:#dbe6f8;margin-top:1px;}
+.fa{color:#c5a028;font-weight:700;font-size:14px;}
+
+/* ===== NOTE ===== */
+.note{background:#eef3fb;border-left:4px solid #1a3a6b;padding:6px 8px;font-size:10.5px;
+  border-radius:0 5px 5px 0;line-height:1.4;}
+.note-r{background:#fbf0f0;border-left:4px solid #a02121;padding:6px 8px;font-size:10.5px;
+  border-radius:0 5px 5px 0;line-height:1.4;}
+.note-g{background:#eef8ef;border-left:4px solid #1e5c34;padding:6px 8px;font-size:10.5px;
+  border-radius:0 5px 5px 0;line-height:1.4;}
+
+/* ===== TRANSITION LIST ===== */
+.tr-list{display:flex;flex-direction:column;gap:4px;}
+.tr-item{display:flex;gap:6px;font-size:10.5px;background:#f7f9fd;border:1px dashed #c8d8ee;
+  border-radius:5px;padding:5px 7px;line-height:1.4;}
+.tr-icon{flex-shrink:0;}
+
+/* ===== FOOTER ===== */
+.footer{display:flex;justify-content:space-between;align-items:center;background:#1a3a6b;color:#dfe8fa;
+  padding:10px 20px;font-size:10.5px;border-top:4px solid #c5a028;}
+
+/* ===== ZOOM MODAL ===== */
+.zoomable{cursor:zoom-in;position:relative;transition:outline .15s;}
+.zoomable:hover{outline:2px dashed rgba(197,160,40,.85);outline-offset:3px;}
+.zoomable:hover::after{content:'🔍 Click để phóng to';position:absolute;top:3px;right:5px;
+  background:rgba(26,58,107,.9);color:#ffe08a;font-size:9.5px;font-weight:700;
+  font-family:'Times New Roman',serif;padding:2px 8px;border-radius:10px;pointer-events:none;
+  white-space:nowrap;z-index:10;}
+#zx-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9990;backdrop-filter:blur(3px);}
+#zx-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9995;background:#fff;
+  border-radius:14px;box-shadow:0 8px 48px rgba(0,0,0,.45);width:auto;max-width:min(96vw,1100px);
+  max-height:90vh;box-sizing:border-box;display:none;flex-direction:column;}
+@media(max-width:768px){#zx-modal{position:fixed!important;width:96vw!important;max-width:96vw!important;
+  max-height:88vh!important;border-radius:12px!important;top:50%!important;left:50%!important;
+  bottom:auto!important;transform:translate(-50%,-50%)!important;}}
+#zx-titlebar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 10px;
+  border-bottom:2px solid #e8eef8;flex-shrink:0;}
+#zx-title{font-family:'Times New Roman',serif;font-size:14px;font-weight:700;color:#1a3a6b;flex:1;margin-right:12px;}
+#zx-close{cursor:pointer;width:28px;height:28px;border-radius:50%;background:#f0f4fb;border:none;
+  font-size:15px;line-height:28px;text-align:center;flex-shrink:0;}
+#zx-scroll{overflow:auto;-webkit-overflow-scrolling:touch;padding:16px;flex:1;min-width:0;}
+#zx-inner{display:inline-block;min-width:100%;box-sizing:border-box;font-family:'Times New Roman',serif;}
+@media(max-width:768px){#zx-inner{min-width:unset;width:100%;display:block;}}
+#zx-inner table{width:100%;min-width:max-content;border-collapse:collapse;font-size:13px;}
+#zx-inner table th{padding:7px 10px;font-size:11.5px;font-weight:700;color:#fff;text-align:center;}
+#zx-inner table td{border:1px solid #c8d8e8;padding:7px 10px;vertical-align:middle;line-height:1.5;font-size:12.5px;}
+#zx-inner table tr:nth-child(even) td{background:#f4f7fb;}
+#zx-inner .ri,#zx-inner .pi,#zx-inner .tr-item{font-size:13px;}
+#zx-inner .sh{font-size:14px;padding:9px 12px;}
+#zx-inner .sb-num{font-size:19px;}
+#zx-inner .sb-unit,#zx-inner .sb-desc{font-size:11px;}
+#zx-zoombar{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px;
+  border-top:1px solid #e8eef8;flex-shrink:0;background:#fafbfe;}
+.zxb{cursor:pointer;padding:4px 14px;border-radius:16px;border:1px solid #9ab8d8;background:#f0f5fb;
+  font-family:'Times New Roman',serif;font-size:13px;color:#1a3a6b;font-weight:700;}
+#zx-scale{font-family:'Times New Roman',serif;font-size:12px;color:#6a8aaa;min-width:44px;text-align:center;}
+#zx-hint{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(26,58,107,.9);
+  color:#fff;font-family:'Times New Roman',serif;font-size:12px;padding:6px 16px;border-radius:20px;
+  z-index:9989;pointer-events:none;transition:opacity .5s;white-space:nowrap;}
+#zx-hint.hidden{opacity:0;}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="hdr-emblem">🏗️</div>
+    <div class="hdr-main">
+      <div class="hdr-title">NGHỊ ĐỊNH SỐ 207/2026/NĐ-CP<br>Quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng</div>
+      <div class="hdr-sub">Chính phủ ban hành · Hà Nội, 15/6/2026 · KT.TTg – Phó Thủ tướng Phạm Gia Túc ký · Thay thế NĐ 06/2021/NĐ-CP (đã sửa đổi bởi NĐ 35/2023, 175/2024, 14/2026, 67/2026)</div>
+    </div>
+    <div class="hdr-pills">
+      <div class="hdr-pill">📌 5 Chương · 54 Điều · 11 Phụ lục</div>
+      <div class="hdr-pill">⏱ Hiệu lực từ 01/7/2026</div>
+    </div>
+  </div>
+
+  <!-- BODY 4 CỘT -->
+  <div class="body">
+
+    <!-- ============ CỘT 1 — CHƯƠNG I ============ -->
+    <div class="col">
+
+      <div class="sh"><span class="sh-icon">📖</span><span class="sh-text">CHƯƠNG I. NHỮNG QUY ĐỊNH CHUNG</span><span class="sh-art">Đ.1–11</span></div>
+      <div class="blk">
+        <div class="ri"><span class="ri-icon">🎯</span><div class="ri-text"><strong>Điều 1. Phạm vi & đối tượng:</strong> Quy định chi tiết 12 nội dung của Luật Xây dựng 135/2025/QH15 (loại công trình; hồ sơ hoàn thành; khởi công; công trường; an toàn thi công; phá dỡ; sự cố; QLCL–nghiệm thu; bàn giao; bảo hành; bảo trì; dừng khai thác). Áp dụng cho mọi tổ chức, cá nhân trong/ngoài nước liên quan xây dựng tại VN.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">📚</span><span class="sh-text">Điều 2 – Giải thích từ ngữ (19 khoản)</span></div>
+      <div class="blk">
+        <div class="pg">
+          <div class="pi"><span class="pi-num">1</span><div class="pi-text">QLCL công trình: hoạt động QL bảo đảm chất lượng, an toàn công trình.</div></div>
+          <div class="pi"><span class="pi-num">3</span><div class="pi-text">Bản vẽ hoàn công: thể hiện vị trí, kích thước thực tế.</div></div>
+          <div class="pi"><span class="pi-num">8</span><div class="pi-text">Kiểm định XD: kiểm tra, đánh giá chất lượng/nguyên nhân hư hỏng.</div></div>
+          <div class="pi"><span class="pi-num">9</span><div class="pi-text">Giám định XD: kiểm định + đánh giá tuân thủ pháp luật, do CQNN thực hiện.</div></div>
+          <div class="pi"><span class="pi-num">10</span><div class="pi-text">Bảo trì: kiểm tra, quan trắc, kiểm định, bảo dưỡng, sửa chữa… không đổi công năng.</div></div>
+          <div class="pi"><span class="pi-num">14</span><div class="pi-text">Bảo hành: cam kết khắc phục hư hỏng của nhà thầu trong thời hạn nhất định.</div></div>
+          <div class="pi"><span class="pi-num">17</span><div class="pi-text">An toàn thi công: giải pháp phòng chống yếu tố nguy hiểm, có hại.</div></div>
+          <div class="pi"><span class="pi-num">18</span><div class="pi-text">Biện pháp bảo đảm an toàn: theo Phụ lục III Nghị định.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🏛️</span><span class="sh-text">Điều 3 – Phân loại công trình</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Theo kết cấu:</strong> nhà; cầu-đường-hầm-bến cảng; trụ-tháp-bể-silô-đê đập kè; đường ống; kết cấu khác.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Theo công năng (6 nhóm – Phụ lục I):</strong> Dân dụng · Công nghiệp · Hạ tầng kỹ thuật · Giao thông vận tải · Nông nghiệp & môi trường · Quốc phòng, an ninh.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">⚖️</span><span class="sh-text">Điều 4 – Nguyên tắc chung</span></div>
+      <div class="blk">
+        <div class="rl">
+          <div class="ri"><div class="ri-text">Quản lý xuyên suốt từ khởi công → thi công → khai thác → bảo hành, bảo trì.</div></div>
+          <div class="ri"><div class="ri-text">Chủ đầu tư tổ chức QL phù hợp hình thức đầu tư, giao thầu, quy mô.</div></div>
+          <div class="ri"><div class="ri-text">Nhà thầu chịu trách nhiệm trực tiếp, toàn diện về phần việc của mình; nghiệm thu của CĐT không thay thế trách nhiệm nhà thầu.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🤝</span><span class="sh-text">Điều 5 – Phân định trách nhiệm chủ thể</span></div>
+      <div class="blk">
+        <div class="rl">
+          <div class="ri"><div class="ri-text">BQL dự án trực thuộc CĐT; tư vấn QLDA/giám sát thuê ngoài; doanh nghiệp dự án PPP.</div></div>
+          <div class="ri"><div class="ri-text">Hợp đồng EPC / chìa khóa trao tay: CĐT & nhà thầu thỏa thuận phạm vi giám sát giao lại.</div></div>
+          <div class="ri"><div class="ri-text">Liên danh nhà thầu: từng thành viên tự chịu trách nhiệm phần việc, có văn bản thỏa thuận liên danh.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🔬</span><span class="sh-text">Điều 6–9 · Thí nghiệm, quan trắc, kiểm định, giám định</span></div>
+      <div class="blk">
+        <div class="rl">
+          <div class="ri"><div class="ri-text"><strong>Đ.6</strong> Thí nghiệm chuyên ngành: tổ chức/cá nhân có năng lực, số liệu trung thực.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.7</strong> Quan trắc khi thi công: bắt buộc theo thiết kế hoặc khi công trình sụt/trượt/lún/nứt bất thường.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.8</strong> Thí nghiệm đối chứng/kiểm định/thử tải: khi nghi ngờ chất lượng, phục vụ cải tạo, bảo trì; chi phí ai gây lỗi người đó chịu.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.9</strong> Giám định XD: UBND cấp tỉnh chủ trì (địa bàn); Bộ chuyên ngành khi được TTg giao.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🏠</span><span class="sh-text">Điều 10 – Nhà ở riêng lẻ</span></div>
+      <div class="blk">
+        <table class="gt">
+          <thead><tr><th>Quy mô</th><th>Yêu cầu thiết kế</th></tr></thead>
+          <tbody>
+            <tr><td>&lt;3 tầng, không hầm, &lt;250m², &lt;12m</td><td>Chủ nhà tự thiết kế</td></tr>
+            <tr><td>&lt;7 tầng hoặc 1 tầng hầm</td><td>Tổ chức/cá nhân chuyên môn thực hiện</td></tr>
+            <tr><td>≥7 tầng hoặc ≥2 tầng hầm</td><td>Chuyên môn + tuân thủ PCCC</td></tr>
+          </tbody>
+        </table>
+        <div class="note">📌 Chủ sở hữu tự tổ chức thi công, giám sát, chịu trách nhiệm an toàn công trình lân cận.</div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">💻</span><span class="sh-text">Điều 11 – Ứng dụng CNTT/BIM</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text">CĐT & nhà thầu được thỏa thuận dùng BIM để quản lý thi công, nghiệm thu, bàn giao; hồ sơ điện tử phải trích xuất bản giấy khi CQNN yêu cầu.</div></div>
+      </div>
+
+    </div>
+
+    <!-- ============ CỘT 2 — CHƯƠNG II MỤC 1 ============ -->
+    <div class="col">
+
+      <div class="sh"><span class="sh-icon">🚧</span><span class="sh-text">CHƯƠNG II (Mục 1). QUẢN LÝ THI CÔNG XÂY DỰNG</span><span class="sh-art">Đ.12–27</span></div>
+      <div class="blk">
+        <div class="rl">
+          <div class="ri"><div class="ri-text"><strong>Đ.12 Khởi công:</strong> đủ điều kiện theo khoản 1 Đ.48 Luật XD; CĐT gửi thông báo khởi công (mẫu Phụ lục V) tới CQ quản lý XD địa phương.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.13 Công trường:</strong> biển báo (tên, quy mô, ngày KC-HT, CĐT, phối cảnh); rào chắn; sắp xếp vật tư gọn gàng; biển chỉ dẫn an toàn/PCCC.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">📦</span><span class="sh-text">Điều 14 – Quản lý vật liệu, sản phẩm, thiết bị</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text">Nhà cung ứng/chế tạo: thí nghiệm, cung cấp chứng chỉ; Bên giao thầu: kiểm tra, lập hồ sơ QLCL.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Hồ sơ QLCL vật liệu (7 loại):</strong> chứng nhận chất lượng · chứng từ xuất xứ · giấy hợp quy · tài liệu liên quan · kết quả thí nghiệm/kiểm định · biên bản nghiệm thu · tài liệu khác.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">👷</span><span class="sh-text">Điều 15 – Trách nhiệm nhà thầu thi công (18 khoản)</span></div>
+      <div class="blk">
+        <div class="pg">
+          <div class="pi"><span class="pi-num">1</span><div class="pi-text">Tiếp nhận, quản lý mặt bằng, mốc giới.</div></div>
+          <div class="pi"><span class="pi-num">3</span><div class="pi-text">Lập & trình CĐT kế hoạch thí nghiệm, biện pháp thi công/an toàn, tiến độ.</div></div>
+          <div class="pi"><span class="pi-num">9</span><div class="pi-text">Dừng thi công khi có sai sót/sự cố/nguy cơ mất an toàn.</div></div>
+          <div class="pi"><span class="pi-num">13</span><div class="pi-text">Lập nhật ký thi công & bản vẽ hoàn công (Phụ lục II).</div></div>
+          <div class="pi"><span class="pi-num">18</span><div class="pi-text">Bộ phận an toàn: huấn luyện, giám sát PPE, tạm dừng khi vi phạm.</div></div>
+          <div class="pi"><span class="pi-num">16</span><div class="pi-text">Hoàn trả mặt bằng sau nghiệm thu.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🏢</span><span class="sh-text">Điều 16 – Trách nhiệm chủ đầu tư (20 khoản)</span></div>
+      <div class="blk">
+        <div class="pg">
+          <div class="pi"><span class="pi-num">1</span><div class="pi-text">Bàn giao mặt bằng đúng tiến độ.</div></div>
+          <div class="pi"><span class="pi-num">2</span><div class="pi-text">Tổ chức giám sát thi công (Đ.20).</div></div>
+          <div class="pi"><span class="pi-num">12</span><div class="pi-text">Tạm dừng/đình chỉ nhà thầu khi mất an toàn.</div></div>
+          <div class="pi"><span class="pi-num">15</span><div class="pi-text">Gửi báo cáo hoàn thành thi công tới CQ kiểm tra nghiệm thu.</div></div>
+          <div class="pi"><span class="pi-num">20</span><div class="pi-text">Người QL an toàn của CĐT: giám sát, phối hợp, tạm dừng thi công.</div></div>
+          <div class="pi"><span class="pi-num">11</span><div class="pi-text">Lập hồ sơ hoàn thành công trình (Đ.28).</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">👤</span><span class="sh-text">Điều 17 – Trách nhiệm người lao động</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text">Tuân thủ nội quy an toàn · báo cáo nguy cơ · từ chối việc không an toàn · chỉ nhận việc đã được huấn luyện, cấp thẻ ATVSLĐ · tham gia ứng cứu sự cố.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">📊</span><span class="sh-text">Điều 18–19 · Khối lượng & tiến độ</span></div>
+      <div class="blk">
+        <div class="note-r">⚠️ Điều 18: Nghiêm cấm khai khống, khai tăng khối lượng, thông đồng gây sai khối lượng thanh toán.</div>
+        <div class="ri"><div class="ri-text"><strong>Điều 19:</strong> Công trình quy mô lớn lập tiến độ theo tháng/quý/năm; điều chỉnh không ảnh hưởng tiến độ tổng thể.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🔍</span><span class="sh-text">Điều 20 – Giám sát thi công (13 nội dung)</span></div>
+      <div class="blk">
+        <div class="rl">
+          <div class="ri"><div class="ri-text">Kiểm tra năng lực nhà thầu; chấp thuận biện pháp thi công/an toàn; kiểm tra vật liệu; giám sát an toàn & quan trắc; yêu cầu tạm dừng khi vi phạm; nghiệm thu, xác nhận khối lượng & bản vẽ hoàn công.</div></div>
+          <div class="ri b"><div class="ri-text"><strong>Vốn đầu tư công:</strong> tổ chức giám sát phải độc lập với nhà thầu thi công/cung ứng, không được kiêm kiểm định.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Dự án PPP:</strong> cơ quan ký hợp đồng kiểm tra năng lực, đề cương kiểm tra, có quyền yêu cầu tạm dừng thi công, tổ chức kiểm định khi nghi ngờ.</div></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">✍️</span><span class="sh-text">Điều 21 – Giám sát tác giả (thiết kế)</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text">Nhà thầu thiết kế giải thích hồ sơ thiết kế, phối hợp xử lý vướng mắc, lập báo cáo đánh giá khi hoàn thành thi công.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">✅</span><span class="sh-text">Điều 22–24 · Nghiệm thu</span></div>
+      <div class="blk">
+        <div class="flow">
+          <div class="fs"><div class="fs-num">1</div><div class="fs-title">Công việc XD</div><div class="fs-desc">Đ.22 – trong 24h</div></div>
+          <div class="fa">›</div>
+          <div class="fs"><div class="fs-num">2</div><div class="fs-title">Giai đoạn/bộ phận</div><div class="fs-desc">Đ.23 – theo thỏa thuận</div></div>
+          <div class="fa">›</div>
+          <div class="fs"><div class="fs-num">3</div><div class="fs-title">Hoàn thành HMCT/CT</div><div class="fs-desc">Đ.24</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Điều 24 – điều kiện nghiệm thu hoàn thành:</strong> thi công đủ theo thiết kế; nghiệm thu công việc/giai đoạn đầy đủ; đạt yêu cầu kỹ thuật; tuân thủ PCCC-môi trường. Có thể nghiệm thu có điều kiện (còn tồn tại không ảnh hưởng an toàn/công năng).</div></div>
+        <div class="ri"><div class="ri-text"><strong>Thành phần ký biên bản:</strong> đại diện CĐT · nhà thầu giám sát · nhà thầu thi công · nhà thầu thiết kế · cơ quan ký hợp đồng (PPP, nếu có).</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🕵️</span><span class="sh-text">Điều 25–27 · Kiểm tra công tác nghiệm thu</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.25–26 Đối tượng & thẩm quyền:</strong> công trình dự án quan trọng QG, quy mô lớn-kỹ thuật phức tạp (Phụ lục IX); phân cấp cho Hội đồng KTNN, Bộ chuyên ngành, Bộ XD, UBND cấp tỉnh, Hà Nội/TPHCM.</div></div>
+        <div class="stat-row">
+          <div class="sb"><div class="sb-num">≤3</div><div class="sb-unit">lần</div><div class="sb-desc">Kiểm tra khi thi công (cấp đặc biệt/I)</div></div>
+          <div class="sb"><div class="sb-num">≤2</div><div class="sb-unit">lần</div><div class="sb-desc">Công trình còn lại</div></div>
+          <div class="sb gold"><div class="sb-num">10</div><div class="sb-unit">ngày LV</div><div class="sb-desc">Thông báo kết quả kiểm tra thi công</div></div>
+        </div>
+        <div class="stat-row">
+          <div class="sb gold"><div class="sb-num">16</div><div class="sb-unit">ngày LV</div><div class="sb-desc">Kiểm tra nghiệm thu HT – cấp đặc biệt/I</div></div>
+          <div class="sb gold"><div class="sb-num">12</div><div class="sb-unit">ngày LV</div><div class="sb-desc">Kiểm tra nghiệm thu HT – cấp còn lại</div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============ CỘT 3 — CHƯƠNG II MỤC 2 + CHƯƠNG III ============ -->
+    <div class="col">
+
+      <div class="sh"><span class="sh-icon">🔑</span><span class="sh-text">CHƯƠNG II (Mục 2). BÀN GIAO CÔNG TRÌNH</span><span class="sh-art">Đ.28–31</span></div>
+      <div class="blk">
+        <div class="rl">
+          <div class="ri"><div class="ri-text"><strong>Đ.28 Hồ sơ hoàn thành:</strong> lập bằng tiếng Việt (có thể kèm tiếng Anh nếu có yếu tố nước ngoài); lập chung hoặc riêng theo hạng mục.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.29 Điều kiện khai thác, sử dụng:</strong> đã nghiệm thu Đ.24; công trình thuộc diện kiểm tra phải có văn bản chấp thuận của CQNN; có giấy phép/đăng ký môi trường.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.30 Bàn giao:</strong> nhà thầu bàn giao bản vẽ hoàn công, quy trình vận hành/bảo trì; CĐT lập hồ sơ phục vụ QL-sử dụng (Phụ lục X) bàn giao chủ sở hữu.</div></div>
+          <div class="ri"><div class="ri-text"><strong>Đ.31 Bàn giao trong khu đô thị:</strong> hạ tầng kỹ thuật/xã hội bàn giao khi đã vận hành thử, kết nối hạ tầng; biên bản có đại diện CĐT dự án, CQ tiếp nhận, đơn vị vận hành.</div></div>
+        </div>
+      </div>
+
+      <div class="sh g"><span class="sh-icon">🛡️</span><span class="sh-text">CHƯƠNG III (Mục 1). BẢO HÀNH</span><span class="sh-art">Đ.32–33</span></div>
+      <div class="blk">
+        <div class="stat-row">
+          <div class="sb g"><div class="sb-num">24</div><div class="sb-unit">tháng ↑</div><div class="sb-desc">Cấp đặc biệt & I (vốn NN)</div></div>
+          <div class="sb g"><div class="sb-num">12</div><div class="sb-unit">tháng ↑</div><div class="sb-desc">Cấp còn lại (vốn NN)</div></div>
+          <div class="sb g"><div class="sb-num">3%</div><div class="sb-unit">giá trị HĐ</div><div class="sb-desc">Mức bảo hành tối thiểu – cấp đặc biệt/I</div></div>
+          <div class="sb g"><div class="sb-num">5%</div><div class="sb-unit">giá trị HĐ</div><div class="sb-desc">Mức bảo hành tối thiểu – cấp còn lại</div></div>
+        </div>
+        <div class="ri"><div class="ri-text">Thời hạn tính từ ngày CĐT nghiệm thu; thiết bị công trình bảo hành theo NSX, tính từ khi lắp đặt-vận hành. Nhà thầu chỉ hoàn trả tiền/bảo lãnh bảo hành sau khi CĐT xác nhận hoàn thành.</div></div>
+        <div class="ri r"><div class="ri-text">Nhà thầu có quyền <strong>từ chối bảo hành</strong> nếu hư hỏng không do lỗi mình hoặc bất khả kháng.</div></div>
+      </div>
+
+      <div class="sh g"><span class="sh-icon">🔧</span><span class="sh-text">CHƯƠNG III (Mục 2). BẢO TRÌ</span><span class="sh-art">Đ.34–39</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.34 Quy trình bảo trì:</strong> do nhà thầu thiết kế/cung cấp thiết bị lập, CĐT phê duyệt. <strong>Không bắt buộc</strong> lập riêng cho công trình cấp III trở xuống, nhà ở riêng lẻ, công trình tạm (vẫn phải bảo trì theo NĐ).</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.35–36 Kế hoạch & thực hiện:</strong> lập hằng năm (công việc–thời gian–phương thức–chi phí); kiểm tra thường xuyên/định kỳ/đột xuất → bảo dưỡng → sửa chữa định kỳ hoặc đột xuất (thiên tai, va đập…).</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.37 Quan trắc phục vụ bảo trì:</strong> bắt buộc khi có dấu hiệu lún/nghiêng/nứt hoặc theo yêu cầu chuyên ngành.</div></div>
+        <div class="stat-row">
+          <div class="sb"><div class="sb-num">6</div><div class="sb-unit">tháng ↑</div><div class="sb-desc">Bảo hành sửa chữa – cấp II trở xuống</div></div>
+          <div class="sb"><div class="sb-num">12</div><div class="sb-unit">tháng ↑</div><div class="sb-desc">Bảo hành sửa chữa – cấp I trở lên</div></div>
+          <div class="sb"><div class="sb-num">5%</div><div class="sb-unit">giá trị HĐ</div><div class="sb-desc">Mức tiền bảo hành sửa chữa (tối thiểu)</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Đ.39 Chi phí bảo trì:</strong> gồm bảo dưỡng theo KH năm, sửa chữa định kỳ/đột xuất, kiểm tra-quan trắc-kiểm định, lập/điều chỉnh quy trình.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🦺</span><span class="sh-text">Mục 3. ĐÁNH GIÁ AN TOÀN CÔNG TRÌNH</span><span class="sh-art">Đ.40–41</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text">Đánh giá định kỳ khả năng làm việc của kết cấu chịu lực chính; áp dụng QCVN/TCVN hiện hành. Chủ sở hữu tự thực hiện hoặc thuê tổ chức kiểm định; tổ chức kiểm định chịu trách nhiệm về chất lượng đánh giá.</div></div>
+      </div>
+
+      <div class="sh r"><span class="sh-icon">🚨</span><span class="sh-text">Mục 4. CÔNG TRÌNH NGUY HIỂM · HẾT HẠN · PHÁ DỠ</span><span class="sh-art">Đ.42–44</span></div>
+      <div class="blk">
+        <div class="note-r">⚠️ <strong>Đ.42:</strong> Có nguy cơ sập đổ → chủ sở hữu/CQNN thực hiện ngay biện pháp khẩn cấp: hạn chế/ngừng sử dụng, khoanh vùng, di chuyển người-tài sản. Mọi công dân có quyền báo tin.</div>
+        <div class="ri"><div class="ri-text"><strong>Đ.43 Hết hạn sử dụng:</strong> báo cáo CQNN tối thiểu <strong>12 tháng</strong> trước khi hết hạn (công trình ảnh hưởng lớn an toàn cộng đồng); CQ có thẩm quyền cho ý kiến trong <strong>10 ngày làm việc</strong>.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.44 Phá dỡ – trình tự:</strong> lập phương án → thẩm tra/phê duyệt (nếu ảnh hưởng lớn) → lập biện pháp thi công & an toàn → giám sát, nghiệm thu phá dỡ.</div></div>
+      </div>
+
+    </div>
+
+    <!-- ============ CỘT 4 — CHƯƠNG IV + V + PHỤ LỤC ============ -->
+    <div class="col">
+
+      <div class="sh r"><span class="sh-icon">💥</span><span class="sh-text">CHƯƠNG IV. SỰ CỐ THI CÔNG & KHAI THÁC</span><span class="sh-art">Đ.45–50</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.45 Báo cáo sự cố:</strong> thông báo nhanh nhất cho UBND xã; báo cáo văn bản cho UBND tỉnh trong <strong>24 giờ</strong>; UBND tỉnh cập nhật CSDL quốc gia trong 24 giờ tiếp theo. Sự cố có thiệt hại về người → báo Bộ Xây dựng.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.46 Giải quyết sự cố:</strong> cơ quan chủ trì là Bộ quản lý chuyên ngành hoặc UBND cấp tỉnh; quyết định dừng thi công/khai thác, phá dỡ, thu dọn hiện trường sau khi thu thập chứng cứ.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.47 Giám định nguyên nhân:</strong> thành lập Tổ điều tra sự cố; xác định nguyên nhân, đánh giá an toàn sau sự cố, phân định trách nhiệm. Chi phí: bên gây lỗi chịu, nếu bất khả kháng theo hợp đồng/CĐT chịu.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.48 Hồ sơ sự cố:</strong> biên bản hiện trường, tài liệu thiết kế-thi công liên quan, hồ sơ giám định, tài liệu giải quyết sự cố.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.49–50 Sự cố mất an toàn lao động</strong> (do máy/thiết bị & tai nạn lao động): khai báo nhanh nhất tới cơ quan chuyên môn xây dựng; báo cáo tổng hợp UBND tỉnh trước <strong>15/12 hằng năm</strong>.</div></div>
+      </div>
+
+      <div class="sh gold"><span class="sh-icon">📜</span><span class="sh-text">CHƯƠNG V. ĐIỀU KHOẢN THI HÀNH</span><span class="sh-art">Đ.51–54</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.51 Trách nhiệm thi hành:</strong> Bộ Xây dựng quản lý thống nhất; các bộ chuyên ngành (NN&MT, Công Thương, QP, CA) quản lý theo lĩnh vực; UBND cấp tỉnh quản lý theo địa bàn, có thể phân cấp Ban QL KCN/KCX/UBND xã.</div></div>
+        <div class="tr-list">
+          <div class="tr-item"><span class="tr-icon">📅</span><span><strong>Đ.52 Hiệu lực:</strong> từ 01/7/2026. Thay thế NĐ 06/2021/NĐ-CP (và các NĐ sửa đổi 35/2023, 175/2024, 14/2026, 67/2026). Bãi bỏ một số điều của NĐ 140/2025, 144/2025, 11/2013.</span></div>
+          <div class="tr-item"><span class="tr-icon">🔁</span><span><strong>Đ.53 Chuyển tiếp:</strong> dự án đã quyết định đầu tư trước hiệu lực → loại/cấp theo quy định cũ; hồ sơ TTHC đã tiếp nhận tiếp tục theo văn bản cũ; công trình đã khởi công trước hiệu lực xử lý theo từng trường hợp cụ thể (khoản 3-5).</span></div>
+          <div class="tr-item"><span class="tr-icon">🏁</span><span><strong>Đ.54 Tổ chức thực hiện:</strong> Bộ trưởng, Thủ trưởng CQ ngang bộ, Chủ tịch UBND tỉnh chịu trách nhiệm thi hành; Bộ Xây dựng chủ trì hướng dẫn.</span></div>
+        </div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🗂️</span><span class="sh-text">TỔNG QUAN 11 PHỤ LỤC</span></div>
+      <div class="blk">
+        <table class="gt">
+          <thead><tr><th>Phụ lục</th><th>Nội dung</th></tr></thead>
+          <tbody>
+            <tr><td>I</td><td>Phân loại công trình theo công năng (6 nhóm)</td></tr>
+            <tr><td>II</td><td>Nhật ký thi công (IIa) · Bản vẽ hoàn công (IIb)</td></tr>
+            <tr><td>III</td><td>Biện pháp bảo đảm an toàn thi công (11 nội dung)</td></tr>
+            <tr><td>IV</td><td>Báo cáo giám sát thi công: định kỳ (IVa) · hoàn thành gói thầu (IVb)</td></tr>
+            <tr><td>V</td><td>Mẫu Thông báo khởi công xây dựng</td></tr>
+            <tr><td>VI</td><td>Mẫu Báo cáo hoàn thành thi công xây dựng</td></tr>
+            <tr><td>VII</td><td>Danh mục hồ sơ hoàn thành công trình</td></tr>
+            <tr><td>VIII</td><td>Mẫu Thông báo kết quả kiểm tra nghiệm thu</td></tr>
+            <tr><td>IX</td><td>Danh mục công trình quy mô lớn, kỹ thuật phức tạp</td></tr>
+            <tr><td>X</td><td>Danh mục hồ sơ phục vụ quản lý, sử dụng công trình</td></tr>
+            <tr><td>XI</td><td>Báo cáo (XIa) & Thông báo ý kiến (XIb) kéo dài thời hạn sử dụng</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sh"><span class="sh-icon">📏</span><span class="sh-text">Phụ lục IX – Tiêu chí công trình quy mô lớn, kỹ thuật phức tạp</span></div>
+      <div class="blk">
+        <table class="gt">
+          <thead><tr><th>Loại công trình</th><th>Tiêu chí</th><th>Ngưỡng</th></tr></thead>
+          <tbody>
+            <tr><td>Cảng hàng không</td><td>Triệu khách/năm</td><td>≥ 25</td></tr>
+            <tr><td>Đường sắt tốc độ cao</td><td>Tầm quan trọng</td><td>Mọi quy mô</td></tr>
+            <tr><td>Cầu</td><td>Nhịp lớn nhất (m)</td><td>≥ 350</td></tr>
+            <tr><td>Cảng biển</td><td>Tải trọng tàu (DWT)</td><td>≥ 100.000</td></tr>
+            <tr><td>Nhà máy điện hạt nhân</td><td>Công suất (MW)</td><td>≥ 1.000</td></tr>
+            <tr><td>Thủy điện / nhiệt điện</td><td>Công suất (MW)</td><td>≥ 1.000</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note">📌 Phụ lục I phân 6 nhóm công năng: <strong>Dân dụng</strong> (nhà ở, giáo dục, y tế, thể thao, văn hóa, tôn giáo, thương mại, trụ sở…) · <strong>Công nghiệp</strong> (VLXD, luyện kim, khai khoáng, dầu khí, năng lượng, hóa chất, công nghiệp nhẹ) · <strong>Hạ tầng kỹ thuật</strong> (cấp/thoát nước, rác thải, viễn thông, lấn biển) · <strong>Giao thông</strong> (đường bộ, sắt, cầu, hầm, hàng hải, hàng không) · <strong>Nông nghiệp & môi trường</strong> (thủy lợi, đê điều, khí tượng) · <strong>Quốc phòng, an ninh</strong>.</div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span><strong>NĐ 207/2026/NĐ-CP</strong> — Quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng</span>
+    <span>Infographic phổ biến nội bộ — không thay thế văn bản gốc</span>
+  </div>
+
+</div>
+
+<!-- ZOOM MODAL -->
+<div id="zx-backdrop"></div>
+<div id="zx-modal">
+  <div id="zx-titlebar"><span id="zx-title"></span><button id="zx-close">✕</button></div>
+  <div id="zx-scroll"><div id="zx-inner"></div></div>
+  <div id="zx-zoombar">
+    <button class="zxb" id="zx-minus">－ Thu nhỏ</button>
+    <span id="zx-scale">100%</span>
+    <button class="zxb" id="zx-plus">＋ Phóng to</button>
+    <button class="zxb" id="zx-reset">⟳ Reset</button>
+  </div>
+</div>
+<div id="zx-hint">🔍 Click vào bảng / khối nội dung bất kỳ để phóng to</div>
+
+<script>
+(function(){
+  var backdrop=document.getElementById('zx-backdrop'),modal=document.getElementById('zx-modal'),
+      titleEl=document.getElementById('zx-title'),inner=document.getElementById('zx-inner'),
+      closeBtn=document.getElementById('zx-close'),hint=document.getElementById('zx-hint'),
+      scaleEl=document.getElementById('zx-scale'),scale=1,touchMoved=false;
+
+  document.querySelectorAll('.col > *').forEach(function(el){
+    if(el.classList.contains('sh')) return;
+    el.classList.add('zoomable');
+  });
+
+  function openModal(el){
+    var title='',prev=el.previousElementSibling;
+    while(prev){ if(prev.classList.contains('sh')){ var t=prev.querySelector('.sh-text'); if(t) title=t.textContent.trim(); break; } prev=prev.previousElementSibling; }
+    titleEl.textContent=title||'Chi tiết nội dung';
+    inner.innerHTML='';
+    var clone=el.cloneNode(true);
+    clone.classList.remove('zoomable');
+    clone.querySelectorAll('.zoomable').forEach(function(c){ c.classList.remove('zoomable'); });
+    inner.appendChild(clone);
+    scale=1;
+    backdrop.style.display='block'; modal.style.display='flex'; document.body.style.overflow='hidden';
+    requestAnimationFrame(function(){
+      if(window.innerWidth>768){ modal.style.width=Math.min(inner.scrollWidth+56,window.innerWidth*0.96)+'px'; }
+      else { modal.style.width=''; }
+      applyScale();
+    });
+  }
+
+  function closeModal(){ backdrop.style.display='none'; modal.style.display='none'; document.body.style.overflow=''; }
+
+  function applyScale(){
+    scaleEl.textContent=Math.round(scale*100)+'%';
+    inner.style.transform='scale('+scale+')'; inner.style.transformOrigin='top left';
+    if(inner.firstChild){ inner.style.width=(inner.firstChild.scrollWidth*scale)+'px'; inner.style.height=(inner.firstChild.scrollHeight*scale)+'px'; }
+  }
+
+  document.getElementById('zx-plus').addEventListener('click',function(e){ e.stopPropagation(); scale=Math.min(4,+(scale+0.25).toFixed(2)); applyScale(); });
+  document.getElementById('zx-minus').addEventListener('click',function(e){ e.stopPropagation(); scale=Math.max(0.4,+(scale-0.25).toFixed(2)); applyScale(); });
+  document.getElementById('zx-reset').addEventListener('click',function(e){ e.stopPropagation(); scale=1; applyScale(); });
+
+  function findZoomable(t){ while(t&&t!==document.body){ if(t.classList&&t.classList.contains('zoomable')) return t; t=t.parentElement; } return null; }
+
+  document.addEventListener('click',function(e){
+    if(modal.style.display==='flex'){ if(!modal.contains(e.target)) closeModal(); return; }
+    var el=findZoomable(e.target); if(el){ e.preventDefault(); e.stopPropagation(); openModal(el); }
+  });
+
+  document.addEventListener('touchstart',function(){ touchMoved=false; },{passive:true});
+  document.addEventListener('touchmove',function(){ touchMoved=true; },{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(touchMoved) return;
+    if(modal.style.display==='flex'){ if(!modal.contains(e.target)) closeModal(); return; }
+    var el=findZoomable(e.target); if(el){ e.preventDefault(); openModal(el); }
+  },{passive:false});
+
+  closeBtn.addEventListener('click',function(e){ e.stopPropagation(); closeModal(); });
+  closeBtn.addEventListener('touchend',function(e){ e.stopPropagation(); closeModal(); },{passive:true});
+  backdrop.addEventListener('click',closeModal);
+  backdrop.addEventListener('touchend',function(e){ if(!touchMoved) closeModal(); },{passive:true});
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+
+  hint.classList.remove('hidden');
+  setTimeout(function(){ hint.classList.add('hidden'); },5000);
+})();
+</script>
+</body>
+</html>
